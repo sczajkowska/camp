@@ -1,7 +1,7 @@
 const defaults = {
   venues: [
     {
-      name: "Sylwuszka house",
+      name: "Sylwuszka's house",
       desc: "mozna krzczec bo jebac sasiadow · 0 km",
       votes: 5,
       icon: "🏡",
