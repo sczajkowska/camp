@@ -14,7 +14,7 @@ function renderLayout() {
       <div class="sidebar-bottom">
         <div class="mini-profile">
           <div class="avatar">MK</div>
-          <div><strong>Marta</strong><small>Organizatorka</small></div>
+          <div><strong>Sylwuszka</strong><small>Organizatorka</small></div>
         </div>
       </div>
     </aside>
