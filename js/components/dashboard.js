@@ -6,7 +6,7 @@ function renderDashboard() {
         <h1>spotkania na wodke</h1>
         <div class="meta-row">
           <span>▣ 5 grudnia 2026</span>
-          <span>◷ 10:30</span>
+          <span>◷ 19:00</span>
           <span>⌖ polskiego czerwonego krzyza</span>
         </div>
       </div>
