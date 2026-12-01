@@ -3,11 +3,11 @@ function renderDashboard() {
     <section class="hero">
       <div>
         <p class="eyebrow">NAJBLIŻSZE SPOTKANIE</p>
-        <h1>Letni wypad nad wodę</h1>
+        <h1>spotkania na wodke</h1>
         <div class="meta-row">
-          <span>▣ 24 sierpnia 2026</span>
+          <span>▣ 5 grudnia 2026</span>
           <span>◷ 10:30</span>
-          <span>⌖ Jeziorsko</span>
+          <span>⌖ polskiego czerwonego krzyza</span>
         </div>
       </div>
       <button class="primary-btn" id="inviteBtn">+ Zaproś znajomych</button>
